@@ -63,7 +63,7 @@ inputs:
 
   engine-ref:
     description: "DiffVerdict release (git tag of github.com/diffverdict/diffverdict) to run. Default: the release this action version was cut from."
-    default: v7.9.1
+    default: v7.10.0
 
 outputs:
   decision:
